@@ -55,26 +55,26 @@ config.color_scheme = 'Catppuccin Mocha'
 
 config.colors = {
   tab_bar = {
-    background = 'rgba(30,30,46,0.92)',
+    background = 'rgba(30,30,46,0.78)',
     active_tab = {
-      bg_color = 'rgba(49,50,68,0.92)',
+      bg_color = 'rgba(49,50,68,0.78)',
       fg_color = '#cdd6f4',
     },
     inactive_tab = {
-      bg_color = 'rgba(30,30,46,0.92)',
+      bg_color = 'rgba(30,30,46,0.78)',
       fg_color = '#6c7086',
     },
     inactive_tab_hover = {
-      bg_color = 'rgba(49,50,68,0.92)',
+      bg_color = 'rgba(49,50,68,0.78)',
       fg_color = '#cdd6f4',
       italic = false,
     },
     new_tab = {
-      bg_color = 'rgba(30,30,46,0.92)',
+      bg_color = 'rgba(30,30,46,0.78)',
       fg_color = '#6c7086',
     },
     new_tab_hover = {
-      bg_color = 'rgba(49,50,68,0.92)',
+      bg_color = 'rgba(49,50,68,0.78)',
       fg_color = '#cdd6f4',
       italic = false,
     },
@@ -82,18 +82,18 @@ config.colors = {
 }
 
 config.window_frame = {
-  active_titlebar_bg = 'rgba(30,30,46,0.92)',
-  inactive_titlebar_bg = 'rgba(30,30,46,0.92)',
+  active_titlebar_bg = 'rgba(30,30,46,0.78)',
+  inactive_titlebar_bg = 'rgba(30,30,46,0.78)',
   active_titlebar_fg = '#cdd6f4',
   inactive_titlebar_fg = '#6c7086',
   button_fg = '#cdd6f4',
   button_bg = 'rgba(30,30,46,0)',
   button_hover_fg = '#cdd6f4',
-  button_hover_bg = 'rgba(49,50,68,0.92)',
+  button_hover_bg = 'rgba(49,50,68,0.78)',
 }
 
-config.window_background_opacity = 0.92
-config.text_background_opacity = 0.92
+config.window_background_opacity = 0.78
+config.text_background_opacity = 0.78
 config.macos_window_background_blur = 25
 
 config.window_decorations = "RESIZE"
@@ -109,10 +109,10 @@ config.inactive_pane_hsb = {
 }
 
 config.window_padding = {
-  left = 10,
-  right = 0,
+  left = 40,
+  right = 40,
   top = 20,
-  bottom = 0,
+  bottom = 40,
 }
 
 
