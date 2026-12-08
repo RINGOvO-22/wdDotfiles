@@ -1,0 +1,7 @@
+# uv 全局配置（dotfiles 管理，软链到 ~/.config/uv/uv.toml）
+# 索引走清华 PyPI 镜像；Python 解释器下载保持 uv 默认的 releases.astral.sh
+# （实测 24 MB / 17 s，可用；GitHub Releases 反而直连超时）
+
+[[index]]
+url = "https://pypi.tuna.tsinghua.edu.cn/simple"
+default = true
